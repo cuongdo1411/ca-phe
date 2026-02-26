@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <!-- ===== BASIC SEO ===== -->
+    <meta charset="UTF-8">
+    <title>Cà Phê Nguyên Chất Cao Nguyên | Rang Mộc 100% | Giá Tốt</title>
+    <meta name="description"
+        content="Cà phê nguyên chất 100% từ cao nguyên Việt Nam. Rang mộc truyền thống, không pha tạp, đậm vị – sạch – an toàn. Giao hàng toàn quốc.">
+    <meta name="keywords"
+        content="cà phê nguyên chất, cà phê rang mộc, cà phê sạch, cà phê cao nguyên, mua cà phê ngon">
+    <meta name="author" content="Cà Phê Nguyên Chất">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== SOCIAL SEO ===== -->
+    <meta property="og:title" content="Cà Phê Nguyên Chất Cao Nguyên – Rang Mộc 100%">
+    <meta property="og:description" content="Cà phê sạch, không pha tạp, hương vị đậm đà chuẩn cà phê Việt.">
+    <meta property="og:type" content="website">
+
+    <style>
+        /* ===== NAV BAR ===== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #f7f7f7;
+            color: #333;
+            line-height: 1.7;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: #6d4c41;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .hero img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 8px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            color: #d84315;
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #4e342e;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            background: #fff;
+            margin-top: 25px;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #4e342e;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+            }
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: #4e342e;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+        }
+
+        .logo {
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .menu a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .menu a.active {
+            color: #ffd54f;
+            font-weight: bold;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.6rem;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 768px) {
+            .menu {
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 220px;
+                background: #4e342e;
+                flex-direction: column;
+                padding: 15px;
+                display: none;
+            }
+
+            .menu.show {
+                display: flex;
+            }
+
+            .menu li {
+                margin-bottom: 12px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">☕ Cà Phê Nguyên Chất</a>
+
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+            <ul class="menu" id="menu">
+                <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                <li><a href="#san-pham">Sản phẩm</a></li>
+                <li><a href="#loi-ich">Lợi ích</a></li>
+                <li><a href="#lien-he">Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="gioi-thieu">
+        <h1>Cà Phê Nguyên Chất Cao Nguyên Việt Nam</h1>
+        <p>Rang mộc 100% – Đậm vị – Không pha tạp</p>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO / H2 ===== -->
+        <article class="hero" id="san-pham">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+                alt="Cà phê nguyên chất rang mộc cao nguyên Việt Nam">
+
+            <div class="hero-content">
+                <h2>Cà phê rang xay nguyên chất 100%</h2>
+                <p>
+                    Cà phê của chúng tôi được tuyển chọn từ những hạt cà phê
+                    <strong>Arabica và Robusta</strong> chất lượng cao tại cao nguyên Việt Nam.
+                    Quy trình <strong>rang mộc truyền thống</strong> giúp giữ trọn hương thơm tự nhiên,
+                    vị đậm đà và hậu ngọt kéo dài.
+                </p>
+                <div class="price">180.000đ / 500g</div>
+                <a href="#" class="btn">Mua cà phê ngay</a>
+            </div>
+        </article>
+
+        <!-- ===== SEO CONTENT ===== -->
+        <section id="loi-ich">
+            <h3>Cà phê nguyên chất là gì?</h3>
+            <p>
+                <strong>Cà phê nguyên chất</strong> là cà phê không pha trộn bắp, đậu nành,
+                không tẩm hương liệu hay hóa chất tạo mùi.
+                Khi uống sẽ có vị đắng dịu, chua thanh nhẹ, không gắt cổ,
+                an toàn cho sức khỏe người dùng.
+            </p>
+        </section>
+
+        <section>
+            <h3>Vì sao nên chọn cà phê rang mộc của chúng tôi?</h3>
+            <ul>
+                <li>✔️ 100% cà phê nguyên chất – không pha tạp</li>
+                <li>✔️ Rang mộc, không bơ – không hương liệu</li>
+                <li>✔️ Nguồn gốc rõ ràng từ cao nguyên Việt Nam</li>
+                <li>✔️ Phù hợp pha phin, máy espresso, cold brew</li>
+                <li>✔️ Giao hàng nhanh toàn quốc</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Cách bảo quản cà phê đúng chuẩn</h3>
+            <p>
+                Để cà phê luôn giữ được hương vị thơm ngon, nên bảo quản trong túi kín,
+                tránh ánh nắng trực tiếp và không khí ẩm.
+                Sau khi mở gói, nên sử dụng trong vòng 2–4 tuần.
+            </p>
+        </section>
+
+    </main>
+
+    <footer id="lien-he">
+        © 2026 Cà Phê Nguyên Chất Cao Nguyên | Hotline: 0900 000 000
+    </footer>
+    <script>
+        const menu = document.getElementById("menu");
+        const toggle = document.querySelector(".menu-toggle");
+        const links = document.querySelectorAll(".menu a");
+        const sections = document.querySelectorAll("header[id], section[id], footer[id]");
+
+        // Toggle menu
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+
+        // Đóng menu khi click link
+        links.forEach(link => {
+            link.addEventListener("click", () => {
+                menu.classList.remove("show");
+            });
+        });
+
+        // Đóng menu khi cuộn
+        window.addEventListener("scroll", () => {
+            menu.classList.remove("show");
+
+            let current = "";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 90;
+                if (pageYOffset >= sectionTop) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            links.forEach(link => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === "#" + current) {
+                    link.classList.add("active");
+                }
+            });
+        });
+
+        // Đóng menu khi về màn hình lớn
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 768) {
+                menu.classList.remove("show");
+            }
+        });
+    </script>
+
+</body>
+
+</html>
